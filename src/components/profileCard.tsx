@@ -17,10 +17,10 @@ export function ProfileCard({
     const [exitDirection, setExitDirection] = useState<'right' | null>(null);
 
     const profilePhotos = [
-        '/date1.jpg',
-        '/date2.jpg',
-        '/date3.jpg',
-        '/date5.jpg',
+        `${import.meta.env.BASE_URL}date1.jpg`,
+        `${import.meta.env.BASE_URL}date2.jpg`,
+        `${import.meta.env.BASE_URL}date3.jpg`,
+        `${import.meta.env.BASE_URL}date5.jpg`,
     ];
 
     const x = useMotionValue(0);
